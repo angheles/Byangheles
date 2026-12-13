@@ -1,0 +1,575 @@
+
+/* =========================================
+   BY ANGHELES — ESTILO EDITORIAL
+   ========================================= */
+
+/* 1. VARIABLES Y CONFIGURACIÓN */
+
+:root {
+  --plum: #44142C;
+  --wine: #642444;
+  --black: #0C0C14;
+  --mist: #E4E4EC;
+  --white: #FFFFFF;
+  --soft-white: #F8F6F5;
+
+  --font-title: "Playfair Display", serif;
+  --font-body: "Montserrat", sans-serif;
+  --font-impact: "Bebas Neue", sans-serif;
+
+  --transition: all 0.35s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  background: var(--soft-white);
+  color: var(--black);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* 2. ACCESIBILIDAD */
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 20px;
+  z-index: 1000;
+  padding: 12px 20px;
+  background: var(--plum);
+  color: var(--white);
+}
+
+.skip-link:focus {
+  top: 20px;
+}
+
+/* 3. NAVEGACIÓN */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  min-height: 82px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(248, 246, 245, 0.94);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(68, 20, 44, 0.12);
+}
+
+.brand {
+  font-family: var(--font-title);
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.brand span {
+  color: var(--wine);
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.site-nav a {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  transition: var(--transition);
+}
+
+.site-nav a:hover {
+  color: var(--wine);
+}
+
+.nav-contact {
+  padding: 12px 20px;
+  background: var(--plum);
+  color: var(--white);
+  transition: var(--transition);
+}
+
+.nav-contact:hover {
+  background: var(--wine);
+  color: var(--white) !important;
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--plum);
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* 4. ESTILOS GENERALES DE SECCIONES */
+
+section {
+  padding: 110px 8%;
+}
+
+.section-label {
+  display: inline-block;
+  margin-bottom: 22px;
+  color: var(--wine);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.section-title {
+  max-width: 850px;
+  font-family: var(--font-title);
+  font-size: clamp(42px, 6vw, 78px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -2px;
+}
+
+.section-description {
+  max-width: 620px;
+  margin-top: 25px;
+  color: #66616A;
+  line-height: 1.9;
+}
+
+/* 5. PORTADA / HERO */
+
+.hero {
+  min-height: 88vh;
+  padding: 100px 8%;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 65px;
+  background: var(--plum);
+  color: var(--white);
+}
+
+.hero .section-label {
+  color: #D7AFC2;
+}
+
+.hero h1 {
+  max-width: 750px;
+  font-family: var(--font-title);
+  font-size: clamp(55px, 8vw, 108px);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -3px;
+}
+
+.hero h1 span {
+  color: #D7AFC2;
+  font-style: italic;
+}
+
+.hero p {
+  max-width: 470px;
+  margin-top: 28px;
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.9;
+}
+
+.hero-image {
+  width: 100%;
+  height: 570px;
+  overflow: hidden;
+  background: var(--wine);
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 6. BOTONES */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+  padding: 15px 25px;
+  border: 1px solid var(--white);
+  color: var(--white);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  transition: var(--transition);
+}
+
+.button:hover {
+  background: var(--white);
+  color: var(--plum);
+}
+
+.button-dark {
+  border-color: var(--plum);
+  background: var(--plum);
+  color: var(--white);
+}
+
+.button-dark:hover {
+  background: var(--wine);
+  border-color: var(--wine);
+  color: var(--white);
+}
+
+/* 7. SOBRE MÍ */
+
+.about {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 100px;
+  align-items: start;
+  background: var(--soft-white);
+}
+
+.about h2 {
+  max-width: 500px;
+  color: var(--plum);
+  font-family: var(--font-title);
+  font-size: clamp(43px, 6vw, 76px);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.about-content p {
+  margin-bottom: 20px;
+  color: #625D65;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.experience-number {
+  margin-top: 35px;
+  color: var(--plum);
+  font-family: var(--font-title);
+  font-size: 65px;
+  line-height: 1;
+}
+
+.experience-caption {
+  margin-top: 12px;
+  color: #77717A;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+/* 8. EXPERIENCIA */
+
+.experience {
+  background: var(--black);
+  color: var(--white);
+}
+
+.experience .section-label {
+  color: #D7AFC2;
+}
+
+.experience .section-title {
+  margin-bottom: 55px;
+}
+
+.experience-item {
+  padding: 30px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.experience-item h3 {
+  font-family: var(--font-title);
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.experience-item p {
+  color: #BDB8C2;
+  font-size: 12px;
+}
+
+/* 9. ÁREAS DE ENFOQUE */
+
+.focus {
+  background: var(--mist);
+}
+
+.focus-grid {
+  margin-top: 55px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 50px;
+}
+
+.focus-item {
+  padding: 28px 0;
+  border-top: 1px solid rgba(68, 20, 44, 0.25);
+}
+
+.focus-item h3 {
+  color: var(--plum);
+  font-family: var(--font-title);
+  font-size: 27px;
+  font-weight: 400;
+}
+
+.focus-item p {
+  margin-top: 10px;
+  color: #6C6670;
+  font-size: 12px;
+}
+
+/* 10. PROYECTOS */
+
+.projects {
+  background: var(--soft-white);
+}
+
+.projects-grid {
+  margin-top: 55px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 35px;
+}
+
+.project-card {
+  overflow: hidden;
+}
+
+.project-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--mist);
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.project-card:hover img {
+  transform: scale(1.04);
+}
+
+.project-info {
+  padding: 20px 0;
+}
+
+.project-info h3 {
+  color: var(--plum);
+  font-family: var(--font-title);
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.project-info p {
+  margin-top: 5px;
+  color: #77717A;
+  font-size: 11px;
+}
+
+/* 11. CONTACTO */
+
+.contact {
+  background: var(--plum);
+  color: var(--white);
+  text-align: center;
+}
+
+.contact .section-label {
+  color: #D7AFC2;
+}
+
+.contact .section-title {
+  margin: 0 auto;
+}
+
+.contact p {
+  max-width: 500px;
+  margin: 25px auto 0;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* 12. PIE DE PÁGINA */
+
+.site-footer {
+  padding: 35px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  background: var(--black);
+  color: var(--white);
+}
+
+.site-footer p {
+  color: #AAA5B0;
+  font-size: 10px;
+}
+
+.footer-brand {
+  font-family: var(--font-title);
+  font-size: 21px;
+}
+
+/* 13. ADAPTACIÓN A TABLETS Y MÓVILES */
+
+@media (max-width: 900px) {
+  .site-header {
+    padding: 0 5%;
+  }
+
+  .site-nav {
+    gap: 18px;
+  }
+
+  section {
+    padding: 85px 6%;
+  }
+
+  .hero {
+    gap: 35px;
+  }
+
+  .about {
+    gap: 45px;
+  }
+}
+
+@media (max-width: 700px) {
+  .site-header {
+    min-height: 72px;
+  }
+
+  .nav-toggle {
+    display: block;
+  }
+
+  .site-nav {
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 15px 6% 25px;
+    background: var(--soft-white);
+    border-bottom: 1px solid rgba(68, 20, 44, 0.15);
+  }
+
+  .site-nav.is-open {
+    display: flex;
+  }
+
+  .site-nav a {
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(68, 20, 44, 0.1);
+  }
+
+  .nav-contact {
+    margin-top: 12px;
+    padding: 13px;
+    text-align: center;
+  }
+
+  section {
+    padding: 75px 7%;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 85px 7%;
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .hero h1 {
+    font-size: clamp(52px, 14vw, 76px);
+  }
+
+  .hero-image {
+    height: 420px;
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .focus-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .experience-item {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .site-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* 14. MOVIMIENTO SUAVE */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
